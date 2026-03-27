@@ -12,7 +12,7 @@ use App\Http\Controllers\LlocsController;
 //     ]);
 // })->name('home');
 
-Route::get('/', [HomeController::class, 'index']);
+Route::get('/', [HomeController::class, 'index'])->name('home');
 
 Route::get('/llocs', [LlocsController::class, 'index']);
 Route::post('/llocs', [LlocsController::class, 'store'])->name('create_lloc');
